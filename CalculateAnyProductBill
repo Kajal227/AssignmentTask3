@@ -1,0 +1,35 @@
+package com.tka.AssignmentThree;
+import java.util.Scanner;
+
+public class Calculate_Bill {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Product Name:");
+        String product_Name = sc.next();
+
+        System.out.println("Enter Product Quantity:");
+        int product_Quantity = sc.nextInt();
+
+        System.out.println("Enter Product Price:");
+        double product_Price = sc.nextDouble();
+
+        // Calculate total
+        double totalAmount = product_Quantity * product_Price;
+
+        // Apply discount if applicable
+        if (totalAmount > 1000) {
+            double discount = totalAmount * 0.05;  // 5% discount
+            totalAmount -= discount;
+            System.out.println("5% discount applied: " + discount);
+        }
+
+        System.out.println("----- BILL DETAILS -----");
+        System.out.println("Product Name: " + product_Name);
+        System.out.println("Quantity: " + product_Quantity);
+        System.out.println("Price per Unit: " + product_Price);
+        System.out.println("Final Bill Amount: " + totalAmount);
+
+        
+    }
+}
