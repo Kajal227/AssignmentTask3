@@ -1,0 +1,77 @@
+package com.tka.AssignmentThree;
+
+import java.util.Scanner;
+
+public class Student
+{
+
+	public static void main(String[] args)
+	{
+	
+		Scanner sc=new Scanner(System.in);
+		
+		System.out.println("Enter Student Name");
+		String Stud_Name=sc.next();
+		
+		
+		System.out.println("Enter Student City");
+		String City=sc.next();
+		
+		System.out.println("Enter Student Course Name");
+		String Course_Name=sc.next();
+		
+		
+		System.out.println("Enter 5 Subject Marks:");
+
+	  
+        System.out.println("Enter First Subject Marks");
+        double Sub_First =sc.nextDouble();
+        
+        
+        System.out.println("Enter Second Subject Marks");
+        double Sub_Second =sc.nextDouble();
+        
+        System.out.println("Enter Third Subject Marks");
+        double Sub_Third =sc.nextDouble();
+        
+        
+        System.out.println("Enter Fourth Subject Marks");
+        double Sub_Fourth =sc.nextDouble();
+        
+        
+        System.out.println("Enter Fifth Subject Marks");
+        double Sub_Fifth =sc.nextDouble();
+        
+        
+
+       double ObtainMarks=Sub_First+Sub_Second+Sub_Third+Sub_Fourth+Sub_Fifth;
+       System.out.println("Obtain Marks" +ObtainMarks);
+
+    
+       System.out.println("Enter Total Marks");//500
+       double TotalMarks=sc.nextDouble();
+  
+		
+		
+	   double percentage=(ObtainMarks / TotalMarks)*100;
+		System.out.println("Percentage"+percentage);
+	
+		 if (percentage >= 90)
+	            System.out.println("A+");
+		 
+	        else if (percentage >= 80)
+	     	     System.out.println("A");
+
+	        else if (percentage >= 70)
+ 	            System.out.println("B");
+		 
+	        else if (percentage >= 60)
+ 	            System.out.println("C");
+	        else if (percentage >= 50)
+ 	            System.out.println("D");
+	        else
+ 	            System.out.println("Fail");
+		
+	
+	}
+}
